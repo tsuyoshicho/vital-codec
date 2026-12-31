@@ -19,7 +19,7 @@ jobs:
           submodules: true
 
       - name: Update version and create PR (reviewdog)
-        uses: reviewdog/action-depup/with-pr@913d79bee393e8781552525257650430a28663e6 # v1.6.8
+        uses: reviewdog/action-depup/with-pr@53534a7aa688a4b6f98a5d7eac2a27227468de51 # v1.6.10
         with:
           file: .github/actions/vital-throw-message/Dockerfile
           version_name: REVIEWDOG_VERSION
@@ -35,7 +35,7 @@ jobs:
           submodules: true
 
       - name: Update version and create PR (vim-themis)
-        uses: reviewdog/action-depup/with-pr@913d79bee393e8781552525257650430a28663e6 # v1.6.8
+        uses: reviewdog/action-depup/with-pr@53534a7aa688a4b6f98a5d7eac2a27227468de51 # v1.6.10
         with:
           file: ENVFILE
           version_name: THEMIS_VERSION
